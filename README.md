@@ -1,5 +1,10 @@
 [![smithery badge](https://smithery.ai/badge/@jorekai/db-timetable-mcp)](https://smithery.ai/server/@jorekai/db-timetable-mcp)
 
+> **Based on [jorekai/db-timetable-mcp](https://github.com/jorekai/db-timetable-mcp)** (MIT, © Nils Jorek).
+> I needed it as a network service next to my trip planner, so I moved the server onto the official
+> `@modelcontextprotocol/sdk` and added an SSE/HTTP transport alongside stdio. The API client, tools and
+> resources come from the original project; for the maintained version please use upstream.
+
 # DB Timetable MCP Server
 
 A standardized Model Context Protocol (MCP) server that provides seamless access to Deutsche Bahn's timetable data through MCP tools and resources. This server enables AI assistants and applications to query real-time train schedules, station information, and timetable changes for German railway stations.
